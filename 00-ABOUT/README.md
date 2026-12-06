@@ -1,31 +1,23 @@
-# 00-ABOUT
+# 00 — About this learning journey
 
-This section is your learning map and personal baseline.
+This section is the control center for the repository: define goals, choose a learning path, and review progress based on evidence rather than activity alone.
 
-## Purpose
-Use this folder to define:
-- your goal in cybersecurity
-- your learning journey timeline
-- the topics you want to master
-- the skills you have already built
+## Start here
 
-## Recommended documents
-- `learning-journey.md` — your overall progression path
-- `objectives.md` — target outcomes and learning goals
-- `cybersecurity-roadmap.md` — recommended order of learning
-- `skills-matrix.md` — track confidence and mastery by domain
+1. Choose a target role or a small set of skills to develop.
+2. Use the [cybersecurity roadmap](cybersecurity-roadmap.md) to plan a sensible sequence.
+3. Capture your current experience and goals in the [learning journey](learning-journey.md) and [objectives](objectives.md).
+4. Review the [skills matrix](skills-matrix.md) regularly; note what you can demonstrate, not just what you have read.
+5. Use the templates in [`templates/`](templates/) for consistent lab and project documentation.
 
-## Suggested workflow
-1. Read the roadmap and define your target role.
-2. Set 30/60/90 day goals.
-3. Review your skill matrix every week.
-4. Update notes after each lab or project.
+## Contents
 
-## Role focus ideas
-- SOC Analyst
-- DFIR Analyst
-- Threat Hunter
-- Detection Engineer
-- Cloud Security Analyst
-- Penetration Tester
-- Security Engineer
+- `cybersecurity-roadmap.md` — suggested progression across the repository.
+- `learning-journey.md` — milestones and reflections.
+- `objectives.md` — learning outcomes and goals.
+- `skills-matrix.md` — self-assessment and evidence tracking.
+- `templates/` — lab write-up and project brief templates.
+
+## Keep it useful
+
+Set specific, reviewable goals. For each skill, link to a lab, project, or write-up that demonstrates it. Separate planned, in-progress, and completed work, and be transparent about limitations. Avoid posting personal details you do not want public.
